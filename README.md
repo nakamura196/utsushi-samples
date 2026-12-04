@@ -57,7 +57,7 @@ genetic/bakin-letters/   book.json, f005.xml, f006.xml, f007.xml   (3 pages)
 genetic/saiou-uma/       book.json, f004.xml, f005.xml             (2 pages)
 ```
 
-Each page has two layers, "Main text" and "Short lines", and a few notes. The signs are NDL Koten OCR lines, one sign per line (17 + 28 + 28 and 47 + 74 in the five pages). **The split into layers is mechanical**: lines shorter than 60% of the page's median line height go to "Short lines". It only demonstrates the structure; it is not a palaeographic judgement about writing stages. The notes mark the two lowest-confidence lines of each page. Page statuses: bakin-letters f005 done, f006 in-progress, f007 not set; saiou-uma f004 in-progress, f005 not set.
+Each page has two layers, "Main text" and "Short lines", and a few notes. The signs are NDL Koten OCR lines, one sign per line (17 + 28 + 28 and 47 + 74 in the five pages). **The split into layers is mechanical**: lines shorter than 60% of the page's median line height go to "Short lines". It only demonstrates the structure; it is not a palaeographic judgement about writing stages. The notes mark the two lowest-confidence lines of each page. Page statuses: bakin-letters f005 done, f006 in-progress, f007 not set; saiou-uma f004 in-progress, f005 not set. A page with no status is shown as in progress when it already has signs (as every page here does), and as to do when it is empty.
 
 The status history in `books/` and `genetic/` uses the placeholder account `utsushi-sample`.
 
