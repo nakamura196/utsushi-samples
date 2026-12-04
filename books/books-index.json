@@ -1,8 +1,8 @@
 {
   "version": 1,
   "books": {
-    "kameya-urashima": {"file":"books/docs/kameya-urashima.xml","title":"亀屋万年浦島栄 2巻","manifest":"https://dl.ndl.go.jp/api/iiif/8929445/manifest.json","pages":3,"status":"done","updated":"2026-12-04T12:17:17-07:00"},
+    "kameya-urashima": {"file":"books/docs/kameya-urashima.xml","title":"亀屋万年浦島栄 2巻","manifest":"https://dl.ndl.go.jp/api/iiif/8929445/manifest.json","pages":3,"status":"done","updated":"2026-12-04T12:17:17-07:00","statusBy":"utsushi-sample","statusAt":"2026-12-03T14:05:00Z"},
     "rongo-vol1": {"file":"books/docs/rongo-vol1.xml","title":"論語 10卷 一","manifest":"https://dl.ndl.go.jp/api/iiif/11892692/manifest.json","pages":3,"updated":"2026-12-04T12:17:17-07:00"},
-    "saiou-uma": {"file":"books/docs/saiou-uma.xml","title":"人間万事賽翁馬 3巻","manifest":"https://dl.ndl.go.jp/api/iiif/10301438/manifest.json","pages":3,"status":"in-progress","updated":"2026-12-04T12:17:17-07:00"}
+    "saiou-uma": {"file":"books/docs/saiou-uma.xml","title":"人間万事賽翁馬 3巻","manifest":"https://dl.ndl.go.jp/api/iiif/10301438/manifest.json","pages":3,"status":"in-progress","updated":"2026-12-04T12:17:17-07:00","statusBy":"utsushi-sample","statusAt":"2026-12-02T09:30:00Z"}
   }
 }
