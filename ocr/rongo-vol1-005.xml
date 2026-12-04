@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title>論語 10卷 一, page 5</title>
+      <respStmt>
+        <resp>Automated transcription</resp>
+        <name ref="https://github.com/ndl-lab/ndlkotenocr-lite">NDL Koten OCR-Lite</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <authority>Utsushi sample data</authority>
+      <availability>
+        <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 (transcription and TEI markup; the images are under the terms of the National Diet Library)</licence>
+      </availability>
+    </publicationStmt>
+    <sourceDesc>
+      <p>論語 10卷 一, Rongo (Analects) in 10 volumes, vol. 1. National Diet Library, call number わ123-20, info:ndljp/pid/11892692, https://dl.ndl.go.jp/pid/11892692. Line text is NDL Koten OCR output, not corrected by hand.</p>
+    </sourceDesc>
+  </fileDesc>
+</teiHeader>
+  <text>
+    <body>
+      <p>
+        <pb n="1"/>
+        <lb corresp="#p1-L001" n="1" type="line"/>解還衛主藤伯玉家。見南子。去適宋司馬
+        <lb corresp="#p1-L002" n="2" type="line"/>一桓欲殺之。又去適陳主司城貞子家。居
+        <lb corresp="#p1-L003" n="3" type="line"/>三歳而反于衛。靈公不能用。晋趙氏家臣
+        <lb corresp="#p1-L004" n="4" type="line"/>佛脫以中牟畔。召孔子。孔子欲往亦不果。
+        <lb corresp="#p1-L005" n="5" type="line"/>將西見趙簡子云上河而反又主遂伯玉家
+        <lb corresp="#p1-L006" n="6" type="line"/>靈公問陳不對而行復如陳。李桓子卒。遺
+        <lb corresp="#p1-L007" n="7" type="line"/>言謂康子必召孔子。其臣止之。康子乃召
+        <lb corresp="#p1-L008" n="8" type="line"/>冉求。孔子如蔡及葉。楚昭王將以書社地
+        <lb corresp="#p1-L009" n="9" type="line"/>封孔子。令尹子西不可乃止。又反乎衛。時
+        <lb corresp="#p1-L010" n="10" type="line"/>靈公巳卒衛君輙欲得孔子爲政。而再求
+        <lb corresp="#p1-L011" n="11" type="line"/>爲季氏將與齊戰有功。康子乃召孔子而
+        <lb corresp="#p1-L012" n="12" type="line"/>孔子歸魯實哀公之十一年丁巳而孔子
+        <lb corresp="#p1-L013" n="13" type="line"/>年六十八矣。然嘗終不能用孔子孔子亦
+        <lb corresp="#p1-L014" n="14" type="line"/>不求仕乃叙書傳禮記刪詩正樂序易家
+        <lb corresp="#p1-L015" n="15" type="line"/>繁象説卦文言。弟子蓋三千焉身通六藝
+        <lb corresp="#p1-L016" n="16" type="line"/>者七十二人。十四年庚申魯西狩獲麟孔
+      </p>
+    </body>
+  </text>
+  <facsimile sameAs="https://dl.ndl.go.jp/api/iiif/11892692/manifest.json">
+    <surface lrx="8237" lry="5757" sameAs="https://dl.ndl.go.jp/api/iiif/11892692/canvas/5" ulx="0" uly="0" xml:id="page-1" n="1">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/11892692/R0000005/full/full/0/default.jpg" width="8237px" height="5757px"/>
+      <zone xml:id="p1-L001" ulx="6762" uly="1547" lrx="7045" lry="4680"/>
+      <zone xml:id="p1-L002" ulx="6451" uly="1519" lrx="6757" lry="4700"/>
+      <zone xml:id="p1-L003" ulx="6137" uly="1532" lrx="6430" lry="4693"/>
+      <zone xml:id="p1-L004" ulx="5835" uly="1552" lrx="6116" lry="4680"/>
+      <zone xml:id="p1-L005" ulx="5537" uly="1516" lrx="5835" lry="4708"/>
+      <zone xml:id="p1-L006" ulx="5228" uly="1514" lrx="5534" lry="4705"/>
+      <zone xml:id="p1-L007" ulx="4906" uly="1534" lrx="5202" lry="4682"/>
+      <zone xml:id="p1-L008" ulx="4592" uly="1514" lrx="4893" lry="4711"/>
+      <zone xml:id="p1-L009" ulx="3465" uly="1493" lrx="3761" lry="4705"/>
+      <zone xml:id="p1-L010" ulx="3143" uly="1496" lrx="3454" lry="4708"/>
+      <zone xml:id="p1-L011" ulx="2821" uly="1485" lrx="3117" lry="4703"/>
+      <zone xml:id="p1-L012" ulx="2517" uly="1501" lrx="2801" lry="4685"/>
+      <zone xml:id="p1-L013" ulx="2193" uly="1485" lrx="2497" lry="4711"/>
+      <zone xml:id="p1-L014" ulx="1876" uly="1506" lrx="2180" lry="4693"/>
+      <zone xml:id="p1-L015" ulx="1562" uly="1498" lrx="1861" lry="4685"/>
+      <zone xml:id="p1-L016" ulx="1238" uly="1490" lrx="1552" lry="4674"/>
+    </surface>
+  </facsimile>
+</TEI>

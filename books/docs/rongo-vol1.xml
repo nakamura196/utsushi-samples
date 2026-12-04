@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title>論語 10卷 一</title>
+      <respStmt>
+        <resp>Automated transcription</resp>
+        <name ref="https://github.com/ndl-lab/ndlkotenocr-lite">NDL Koten OCR-Lite</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <authority>Utsushi sample data</authority>
+      <availability>
+        <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 (transcription and TEI markup; the images are under the terms of the National Diet Library)</licence>
+      </availability>
+    </publicationStmt>
+    <sourceDesc>
+      <p>論語 10卷 一, Rongo (Analects) in 10 volumes, vol. 1. National Diet Library, call number わ123-20, info:ndljp/pid/11892692, https://dl.ndl.go.jp/pid/11892692. Line text is NDL Koten OCR output, not corrected by hand.</p>
+    </sourceDesc>
+  </fileDesc>
+</teiHeader>
+  <text>
+    <body>
+      <p>
+        <pb n="1"/>
+        <lb corresp="#p1-L001" n="1" type="line"/>適齋爲高昭子家臣以通乎景公公欲封
+        <lb corresp="#p1-L002" n="2" type="line"/>以尼谿之田晏嬰不可公感之孔子遂行
+        <lb corresp="#p1-L003" n="3" type="line"/>反乎魯。定公元年壬辰孔子年四十三。而
+        <lb corresp="#p1-L004" n="4" type="line"/>季氏強僭其臣陽虎作乱専政故孔子不
+        <lb corresp="#p1-L005" n="5" type="line"/>仕而退脩詩書禮樂弟子彌衆。九年庚子
+        <lb corresp="#p1-L006" n="6" type="line"/>孔子年五十一。公山不紐以費畔李氏召
+        <lb corresp="#p1-L007" n="7" type="line"/>孔子欲往而卒不行。定公以孔子爲中都
+        <lb corresp="#p1-L008" n="8" type="line"/>宰一年四方則之遂爲司空文爲大司冦
+        <lb corresp="#p1-L009" n="9" type="line"/>十年辛丑相定公會齊侯于夾谷齊人歸
+        <lb corresp="#p1-L010" n="10" type="line"/>魯使地。十二年癸卯使仲由爲季氏宰隨
+        <lb corresp="#p1-L011" n="11" type="line"/>三都收其甲兵ノ孟氏不肯隨成圍之不克。
+        <lb corresp="#p1-L012" n="12" type="line"/>十四年乙巳孔子年五十六攝行相事誅
+        <lb corresp="#p1-L013" n="13" type="line"/>少正卯與聞國政。三月魯國大治。齊人大
+        <lb corresp="#p1-L014" n="14" type="line"/>女樂以沮之季桓子受之。郊又不致勝爼
+        <lb corresp="#p1-L015" n="15" type="line"/>於大夫。孔子行適衛主於子路妻兄顔濁
+        <lb corresp="#p1-L016" n="16" type="line"/>郷家。適陳過匡匡人以為陽虎而拘之。既一
+        <pb n="2"/>
+        <lb corresp="#p2-L001" n="1" type="line"/>解還衛主藤伯玉家。見南子。去適宋司馬
+        <lb corresp="#p2-L002" n="2" type="line"/>一桓欲殺之。又去適陳主司城貞子家。居
+        <lb corresp="#p2-L003" n="3" type="line"/>三歳而反于衛。靈公不能用。晋趙氏家臣
+        <lb corresp="#p2-L004" n="4" type="line"/>佛脫以中牟畔。召孔子。孔子欲往亦不果。
+        <lb corresp="#p2-L005" n="5" type="line"/>將西見趙簡子云上河而反又主遂伯玉家
+        <lb corresp="#p2-L006" n="6" type="line"/>靈公問陳不對而行復如陳。李桓子卒。遺
+        <lb corresp="#p2-L007" n="7" type="line"/>言謂康子必召孔子。其臣止之。康子乃召
+        <lb corresp="#p2-L008" n="8" type="line"/>冉求。孔子如蔡及葉。楚昭王將以書社地
+        <lb corresp="#p2-L009" n="9" type="line"/>封孔子。令尹子西不可乃止。又反乎衛。時
+        <lb corresp="#p2-L010" n="10" type="line"/>靈公巳卒衛君輙欲得孔子爲政。而再求
+        <lb corresp="#p2-L011" n="11" type="line"/>爲季氏將與齊戰有功。康子乃召孔子而
+        <lb corresp="#p2-L012" n="12" type="line"/>孔子歸魯實哀公之十一年丁巳而孔子
+        <lb corresp="#p2-L013" n="13" type="line"/>年六十八矣。然嘗終不能用孔子孔子亦
+        <lb corresp="#p2-L014" n="14" type="line"/>不求仕乃叙書傳禮記刪詩正樂序易家
+        <lb corresp="#p2-L015" n="15" type="line"/>繁象説卦文言。弟子蓋三千焉身通六藝
+        <lb corresp="#p2-L016" n="16" type="line"/>者七十二人。十四年庚申魯西狩獲麟孔
+        <pb n="3"/>
+        <lb corresp="#p3-L001" n="1" type="line"/>子作春秋。明年辛酉子路死於衛。十六年
+        <lb corresp="#p3-L002" n="2" type="line"/>壬戌四月巳丑孔子卒。年七十三。葬魯城一
+        <lb corresp="#p3-L003" n="3" type="line"/>北酒上。弟子皆服心喪三年而去。惟子貢
+        <lb corresp="#p3-L004" n="4" type="line"/>一廬於家上凡六年。孔子生鯉字伯魚先卒。
+        <lb corresp="#p3-L005" n="5" type="line"/>伯魚生仮学子思。作中庸
+        <lb corresp="#p3-L006" n="6" type="line"/>何氏曰魯論語二十篇齊論語別有問王知
+        <lb corresp="#p3-L007" n="7" type="line"/>道凡二十二篇。其二十篇中章句頗多於、
+        <lb corresp="#p3-L008" n="8" type="line"/>魯論。古論出孔子壁中。分堯曰下章子張
+        <lb corresp="#p3-L009" n="9" type="line"/>一問以爲一篇有兩子張凡二十一篇。篇次
+        <lb corresp="#p3-L010" n="10" type="line"/>不與齊魯論同
+        <lb corresp="#p3-L011" n="11" type="line"/>程子曰。論語之書成於有子曽子之門人。故
+        <lb corresp="#p3-L012" n="12" type="line"/>其書独二子以子稱
+        <lb corresp="#p3-L013" n="13" type="line"/>程子曰。讀論語有讀了全然無事者。有讀了
+        <lb corresp="#p3-L014" n="14" type="line"/>一後其中得一兩句喜者有讀了後知好之
+        <lb corresp="#p3-L015" n="15" type="line"/>者。有讀了後直有不知手之舞之足之蹈
+        <lb corresp="#p3-L016" n="16" type="line"/>之者
+      </p>
+    </body>
+  </text>
+  <facsimile sameAs="https://dl.ndl.go.jp/api/iiif/11892692/manifest.json">
+    <surface lrx="8237" lry="5757" sameAs="https://dl.ndl.go.jp/api/iiif/11892692/canvas/4" ulx="0" uly="0" xml:id="page-1" n="1">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/11892692/R0000004/full/full/0/default.jpg" width="8237px" height="5757px"/>
+      <zone xml:id="p1-L001" ulx="6726" uly="1493" lrx="7048" lry="4677"/>
+      <zone xml:id="p1-L002" ulx="6412" uly="1503" lrx="6739" lry="4672"/>
+      <zone xml:id="p1-L003" ulx="6098" uly="1503" lrx="6402" lry="4664"/>
+      <zone xml:id="p1-L004" ulx="5771" uly="1503" lrx="6085" lry="4677"/>
+      <zone xml:id="p1-L005" ulx="5470" uly="1496" lrx="5781" lry="4682"/>
+      <zone xml:id="p1-L006" ulx="5164" uly="1493" lrx="5454" lry="4687"/>
+      <zone xml:id="p1-L007" ulx="4837" uly="1480" lrx="5146" lry="4716"/>
+      <zone xml:id="p1-L008" ulx="4541" uly="1498" lrx="4834" lry="4695"/>
+      <zone xml:id="p1-L009" ulx="3431" uly="1532" lrx="3743" lry="4700"/>
+      <zone xml:id="p1-L010" ulx="3089" uly="1552" lrx="3413" lry="4677"/>
+      <zone xml:id="p1-L011" ulx="2785" uly="1555" lrx="3099" lry="4682"/>
+      <zone xml:id="p1-L012" ulx="2471" uly="1516" lrx="2777" lry="4713"/>
+      <zone xml:id="p1-L013" ulx="2180" uly="1537" lrx="2476" lry="4690"/>
+      <zone xml:id="p1-L014" ulx="1848" uly="1519" lrx="2173" lry="4703"/>
+      <zone xml:id="p1-L015" ulx="1534" uly="1539" lrx="1851" lry="4695"/>
+      <zone xml:id="p1-L016" ulx="1228" uly="1544" lrx="1537" lry="4685"/>
+    </surface>
+    <surface lrx="8237" lry="5757" sameAs="https://dl.ndl.go.jp/api/iiif/11892692/canvas/5" ulx="0" uly="0" xml:id="page-2" n="2">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/11892692/R0000005/full/full/0/default.jpg" width="8237px" height="5757px"/>
+      <zone xml:id="p2-L001" ulx="6762" uly="1547" lrx="7045" lry="4680"/>
+      <zone xml:id="p2-L002" ulx="6451" uly="1519" lrx="6757" lry="4700"/>
+      <zone xml:id="p2-L003" ulx="6137" uly="1532" lrx="6430" lry="4693"/>
+      <zone xml:id="p2-L004" ulx="5835" uly="1552" lrx="6116" lry="4680"/>
+      <zone xml:id="p2-L005" ulx="5537" uly="1516" lrx="5835" lry="4708"/>
+      <zone xml:id="p2-L006" ulx="5228" uly="1514" lrx="5534" lry="4705"/>
+      <zone xml:id="p2-L007" ulx="4906" uly="1534" lrx="5202" lry="4682"/>
+      <zone xml:id="p2-L008" ulx="4592" uly="1514" lrx="4893" lry="4711"/>
+      <zone xml:id="p2-L009" ulx="3465" uly="1493" lrx="3761" lry="4705"/>
+      <zone xml:id="p2-L010" ulx="3143" uly="1496" lrx="3454" lry="4708"/>
+      <zone xml:id="p2-L011" ulx="2821" uly="1485" lrx="3117" lry="4703"/>
+      <zone xml:id="p2-L012" ulx="2517" uly="1501" lrx="2801" lry="4685"/>
+      <zone xml:id="p2-L013" ulx="2193" uly="1485" lrx="2497" lry="4711"/>
+      <zone xml:id="p2-L014" ulx="1876" uly="1506" lrx="2180" lry="4693"/>
+      <zone xml:id="p2-L015" ulx="1562" uly="1498" lrx="1861" lry="4685"/>
+      <zone xml:id="p2-L016" ulx="1238" uly="1490" lrx="1552" lry="4674"/>
+    </surface>
+    <surface lrx="8237" lry="5757" sameAs="https://dl.ndl.go.jp/api/iiif/11892692/canvas/6" ulx="0" uly="0" xml:id="page-3" n="3">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/11892692/R0000006/full/full/0/default.jpg" width="8237px" height="5757px"/>
+      <zone xml:id="p3-L001" ulx="6731" uly="1483" lrx="7048" lry="4651"/>
+      <zone xml:id="p3-L002" ulx="6435" uly="1490" lrx="6718" lry="4667"/>
+      <zone xml:id="p3-L003" ulx="6116" uly="1478" lrx="6422" lry="4693"/>
+      <zone xml:id="p3-L004" ulx="5784" uly="1457" lrx="6101" lry="4680"/>
+      <zone xml:id="p3-L005" ulx="5480" uly="1493" lrx="5771" lry="3493"/>
+      <zone xml:id="p3-L006" ulx="5176" uly="1339" lrx="5485" lry="4680"/>
+      <zone xml:id="p3-L007" ulx="4855" uly="1478" lrx="5164" lry="4687"/>
+      <zone xml:id="p3-L008" ulx="4548" uly="1485" lrx="4852" lry="4690"/>
+      <zone xml:id="p3-L009" ulx="3457" uly="1534" lrx="3753" lry="4729"/>
+      <zone xml:id="p3-L010" ulx="3171" uly="1575" lrx="3452" lry="2808"/>
+      <zone xml:id="p3-L011" ulx="2826" uly="1310" lrx="3153" lry="4716"/>
+      <zone xml:id="p3-L012" ulx="2523" uly="1498" lrx="2806" lry="3184"/>
+      <zone xml:id="p3-L013" ulx="2193" uly="1320" lrx="2515" lry="4708"/>
+      <zone xml:id="p3-L014" ulx="1858" uly="1488" lrx="2180" lry="4695"/>
+      <zone xml:id="p3-L015" ulx="1539" uly="1501" lrx="1864" lry="4700"/>
+      <zone xml:id="p3-L016" ulx="1259" uly="1555" lrx="1529" lry="2008"/>
+    </surface>
+  </facsimile>
+</TEI>

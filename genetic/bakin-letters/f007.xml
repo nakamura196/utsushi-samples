@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letters of Kyokutei Bakin [1], image 7</title>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Utsushi sample data</authority>
+        <idno type="ge-editor">bakin-letters/f007</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Image: National Diet Library Digital Collections, info:ndljp/pid/2585164, https://dl.ndl.go.jp/pid/2585164. Sign text is NDL Koten OCR output, not corrected by hand. Layer split is mechanical (lines shorter than 60% of the median line height go to "Short lines").</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ge-editor-tei-profile" version="1">
+          <label>GE Editor TEI profile</label>
+        </application>
+      </appInfo>
+      <tagsDecl>
+        <rendition xml:id="r_L_main" scheme="css">color: #d62728</rendition>
+        <rendition xml:id="r_L_short" scheme="css">color: #1f77b4</rendition>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <listChange ordered="true">
+          <change xml:id="ch_L_main" n="Main text"/>
+          <change xml:id="ch_L_short" n="Short lines"/>
+        </listChange>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change type="created" when="2026-12-01T00:00:00Z"/>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile sameAs="https://dl.ndl.go.jp/api/iiif/2585164/manifest.json">
+    <surface ulx="0" uly="0" lrx="8292" lry="4794" sameAs="https://dl.ndl.go.jp/api/iiif/2585164/canvas/7">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/2585164/R0000007/full/full/0/default.jpg"/>
+      <zone type="layer" xml:id="L_main" n="Main text" change="#ch_L_main" rendition="#r_L_main">
+        <zone type="sign" xml:id="z_f007_001" ulx="8043" uly="915" lrx="8292" lry="3361">
+          <seg>の谷三五軒分共二軒ハいたと也</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_003" ulx="7494" uly="829" lrx="7712" lry="3338">
+          <seg>一先御礼申上候御改置処同板小路丹伝</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_004" ulx="7196" uly="964" lrx="7424" lry="3291">
+          <seg>久々恩供藤恩恵候様御事と申上候</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_005" ulx="6893" uly="974" lrx="7108" lry="3278">
+          <seg>如く右原本を以去夜中構打候</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_006" ulx="6582" uly="974" lrx="6792" lry="3262">
+          <seg>重江本校修共三月下旬有無之趣</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_007" ulx="6260" uly="951" lrx="6481" lry="3338">
+          <seg>上昇移し写に直によりかゝす</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_008" ulx="5934" uly="969" lrx="6193" lry="3348">
+          <seg>堤字多く御座候ニ付無之やう一日と云</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_009" ulx="5607" uly="964" lrx="5861" lry="3314">
+          <seg>但十四才位ならて授しから九月は</seg>
+        </zone>
+        <note corresp="#z_f007_009">Low OCR confidence (0.737); check the reading against the image.</note>
+        <zone type="sign" xml:id="z_f007_010" ulx="5273" uly="951" lrx="5532" lry="3325">
+          <seg>の天まを費しやう火けり云々</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_011" ulx="5001" uly="951" lrx="5206" lry="3309">
+          <seg>わかり候御座にも母さひよめ候様に</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_012" ulx="4713" uly="943" lrx="4944" lry="3317">
+          <seg>一はわ下り一見見七郎屋敷事</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_013" ulx="4421" uly="948" lrx="4636" lry="3268">
+          <seg>御座候つ今度大原水作浚伝</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_014" ulx="4115" uly="951" lrx="4346" lry="3273">
+          <seg>十月返上共先之砌と落幸</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_015" ulx="3838" uly="935" lrx="4073" lry="3262">
+          <seg>被成そこれとの御厚を祈之</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_016" ulx="3534" uly="948" lrx="3770" lry="3278">
+          <seg>附下候せし候云忘れぬ何と存</seg>
+        </zone>
+        <note corresp="#z_f007_016">Low OCR confidence (0.775); check the reading against the image.</note>
+        <zone type="sign" xml:id="z_f007_017" ulx="3236" uly="938" lrx="3490" lry="3293">
+          <seg>右後伝林評を綴り侍候所へ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_018" ulx="2928" uly="969" lrx="3130" lry="3312">
+          <seg>指本の共今従一処に包に差出候</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_019" ulx="2596" uly="954" lrx="2814" lry="3319">
+          <seg>申候かねては写させ給出本を入</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_020" ulx="2327" uly="941" lrx="2552" lry="3335">
+          <seg>御読可被存候処軍手物をとのみ候</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_021" ulx="2029" uly="956" lrx="2254" lry="3397">
+          <seg>近藩の半は去秋中ゟ内手へ罷居也</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_022" ulx="1723" uly="951" lrx="1977" lry="3327">
+          <seg>俊は打参てゝかし外々一人は</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_023" ulx="1449" uly="943" lrx="1684" lry="3314">
+          <seg>遠方にはほ内おやしき住の老人</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_024" ulx="1184" uly="954" lrx="1399" lry="3288">
+          <seg>二れも御外ゟ病気との節は</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_025" ulx="842" uly="967" lrx="1081" lry="3314">
+          <seg>快身のよしとくも七才迄き人の</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_026" ulx="557" uly="967" lrx="780" lry="3281">
+          <seg>にて細字はかきめめ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_027" ulx="282" uly="1003" lrx="498" lry="3317">
+          <seg>筆者被仰除御座候故頼午之間</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f007_028" ulx="0" uly="979" lrx="223" lry="3330">
+          <seg>御座候御とめ置れいつゝへも御たき御供候</seg>
+        </zone>
+      </zone>
+      <zone type="layer" xml:id="L_short" n="Short lines" change="#ch_L_short" rendition="#r_L_short">
+        <zone type="sign" xml:id="z_f007_002" ulx="7766" uly="967" lrx="7955" lry="2304">
+          <seg>ふしなとも風</seg>
+        </zone>
+      </zone>
+    </surface>
+  </facsimile>
+</TEI>

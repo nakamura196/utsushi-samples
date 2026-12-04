@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letters of Kyokutei Bakin [1], image 6</title>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Utsushi sample data</authority>
+        <idno type="ge-editor">bakin-letters/f006</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Image: National Diet Library Digital Collections, info:ndljp/pid/2585164, https://dl.ndl.go.jp/pid/2585164. Sign text is NDL Koten OCR output, not corrected by hand. Layer split is mechanical (lines shorter than 60% of the median line height go to "Short lines").</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ge-editor-tei-profile" version="1">
+          <label>GE Editor TEI profile</label>
+        </application>
+      </appInfo>
+      <tagsDecl>
+        <rendition xml:id="r_L_main" scheme="css">color: #d62728</rendition>
+        <rendition xml:id="r_L_short" scheme="css">color: #1f77b4</rendition>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <listChange ordered="true">
+          <change xml:id="ch_L_main" n="Main text"/>
+          <change xml:id="ch_L_short" n="Short lines"/>
+        </listChange>
+      </creation>
+    </profileDesc>
+    <revisionDesc status="in-progress">
+      <change type="status" status="in-progress" when="2026-12-03T11:20:00Z" who="https://github.com/utsushi-sample"/>
+      <change type="created" when="2026-12-01T00:00:00Z"/>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile sameAs="https://dl.ndl.go.jp/api/iiif/2585164/manifest.json">
+    <surface ulx="0" uly="0" lrx="8292" lry="4794" sameAs="https://dl.ndl.go.jp/api/iiif/2585164/canvas/6">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/2585164/R0000006/full/full/0/default.jpg"/>
+      <zone type="layer" xml:id="L_main" n="Main text" change="#ch_L_main" rendition="#r_L_main">
+        <zone type="sign" xml:id="z_f006_001" ulx="7950" uly="891" lrx="8183" lry="3244">
+          <seg>御趣壱対伝馬町被居え差出候間</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_002" ulx="7639" uly="897" lrx="7851" lry="3257">
+          <seg>順元にもくねさらぬ御覧候由と</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_003" ulx="7318" uly="899" lrx="7595" lry="3244">
+          <seg>奉存候依之今便にて文略共奉仕</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_004" ulx="6947" uly="889" lrx="7240" lry="3255">
+          <seg>申上候趣を以上を御取計分は</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_005" ulx="6647" uly="881" lrx="6903" lry="3293">
+          <seg>奉存候一所へも遠方御労出之方</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_007" ulx="6105" uly="819" lrx="6317" lry="3312">
+          <seg>一豊名様いて今以重屋へ一五貫目付候哉</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_008" ulx="5828" uly="902" lrx="6051" lry="3244">
+          <seg>早速御届可とと申候様之親族は</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_009" ulx="5582" uly="910" lrx="5794" lry="3203">
+          <seg>かゝるこれまく候へ共いそ追々</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_010" ulx="5338" uly="873" lrx="5553" lry="3231">
+          <seg>御領仕被奉存候小天志御守等</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_011" ulx="5061" uly="886" lrx="5255" lry="3242">
+          <seg>之事は厚札置候書又</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_012" ulx="4734" uly="894" lrx="4978" lry="3231">
+          <seg>御入事候はゝ其法に候扨こすれは</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_013" ulx="4405" uly="922" lrx="4633" lry="3156">
+          <seg>可申上先々続相願候庄屋</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_014" ulx="4117" uly="860" lrx="4366" lry="3291">
+          <seg>友人一周鹿氏ゟ三月中於状亡所</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_015" ulx="3864" uly="863" lrx="4107" lry="3224">
+          <seg>恙無之候去年地震地震前ゟ同人</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_016" ulx="3591" uly="860" lrx="3807" lry="3249">
+          <seg>一病外ニて長病ニ相成候者共</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_017" ulx="3322" uly="884" lrx="3527" lry="3226">
+          <seg>奉従いたし大に而地震は</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_018" ulx="3024" uly="850" lrx="3278" lry="3190">
+          <seg>書紙も及返引候よとにて何</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_019" ulx="2752" uly="873" lrx="2983" lry="3185">
+          <seg>右国府之義此度一和に下哉様やえ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_020" ulx="2495" uly="858" lrx="2762" lry="3291">
+          <seg>出し前又之趣に御座候へは普請</seg>
+        </zone>
+        <note corresp="#z_f006_020">Low OCR confidence (0.713); check the reading against the image.</note>
+        <zone type="sign" xml:id="z_f006_021" ulx="2221" uly="850" lrx="2438" lry="3270">
+          <seg>御召すよ下候にも及ふし初候重州</seg>
+        </zone>
+        <note corresp="#z_f006_021">Low OCR confidence (0.763); check the reading against the image.</note>
+        <zone type="sign" xml:id="z_f006_022" ulx="1912" uly="878" lrx="2148" lry="3260">
+          <seg>等渡し方一重畳取候</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_023" ulx="1612" uly="860" lrx="1829" lry="3234">
+          <seg>被下候様奉願候公五郎様此度</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_024" ulx="1280" uly="832" lrx="1516" lry="3270">
+          <seg>一摺当斤上方六何行に上方六匁</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_025" ulx="954" uly="871" lrx="1233" lry="3203">
+          <seg>世源も宜よし一豊前様ゟ例之</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_026" ulx="627" uly="855" lrx="884" lry="3270">
+          <seg>の節三五ツ領分共二軒はいまたし也</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_028" ulx="73" uly="785" lrx="293" lry="3260">
+          <seg>一先御礼申上候御改置処旧板小路丹波守</seg>
+        </zone>
+      </zone>
+      <zone type="layer" xml:id="L_short" n="Short lines" change="#ch_L_short" rendition="#r_L_short">
+        <zone type="sign" xml:id="z_f006_006" ulx="6323" uly="878" lrx="6566" lry="1744">
+          <seg>と入候</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f006_027" ulx="342" uly="899" lrx="542" lry="2249">
+          <seg>ふと事ともや</seg>
+        </zone>
+      </zone>
+    </surface>
+  </facsimile>
+</TEI>

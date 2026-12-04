@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Letters of Kyokutei Bakin [1], image 5</title>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Utsushi sample data</authority>
+        <idno type="ge-editor">bakin-letters/f005</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Image: National Diet Library Digital Collections, info:ndljp/pid/2585164, https://dl.ndl.go.jp/pid/2585164. Sign text is NDL Koten OCR output, not corrected by hand. Layer split is mechanical (lines shorter than 60% of the median line height go to "Short lines").</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ge-editor-tei-profile" version="1">
+          <label>GE Editor TEI profile</label>
+        </application>
+      </appInfo>
+      <tagsDecl>
+        <rendition xml:id="r_L_main" scheme="css">color: #d62728</rendition>
+        <rendition xml:id="r_L_short" scheme="css">color: #1f77b4</rendition>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <listChange ordered="true">
+          <change xml:id="ch_L_main" n="Main text"/>
+          <change xml:id="ch_L_short" n="Short lines"/>
+        </listChange>
+      </creation>
+    </profileDesc>
+    <revisionDesc status="done">
+      <change type="status" status="done" when="2026-12-03T10:00:00Z" who="https://github.com/utsushi-sample"/>
+      <change type="created" when="2026-12-01T00:00:00Z"/>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile sameAs="https://dl.ndl.go.jp/api/iiif/2585164/manifest.json">
+    <surface ulx="0" uly="0" lrx="8292" lry="4794" sameAs="https://dl.ndl.go.jp/api/iiif/2585164/canvas/5">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/2585164/R0000005/full/full/0/default.jpg"/>
+      <zone type="layer" xml:id="L_main" n="Main text" change="#ch_L_main" rendition="#r_L_main">
+        <zone type="sign" xml:id="z_f005_002" ulx="4351" uly="889" lrx="4607" lry="3268">
+          <seg>一箕煙上仕候寒温不順風俗ニ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_003" ulx="4146" uly="904" lrx="4408" lry="3242">
+          <seg>御座候処長地御揃弥左衛門殿御座候</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_004" ulx="3864" uly="915" lrx="4143" lry="3242">
+          <seg>奉存候恐々存候故奉存候事無御座候</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_005" ulx="3617" uly="899" lrx="3877" lry="3255">
+          <seg>以仕其上被成下候貴意御繕有之</seg>
+        </zone>
+        <note corresp="#z_f005_005">Low OCR confidence (0.743); check the reading against the image.</note>
+        <zone type="sign" xml:id="z_f005_006" ulx="3322" uly="891" lrx="3607" lry="3270">
+          <seg>今度は追々御召世被成候哉</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_007" ulx="3008" uly="902" lrx="3301" lry="3249">
+          <seg>書又御用書可申候にも先堅</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_008" ulx="2710" uly="889" lrx="2985" lry="3239">
+          <seg>互に相頼候以上方菅和之下紙</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_009" ulx="2407" uly="884" lrx="2669" lry="3224">
+          <seg>被仰付三本表前ゟ右御状置翌日</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_010" ulx="2081" uly="881" lrx="2319" lry="3231">
+          <seg>御趣ニ付伝馬町申居え差出候間</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_011" ulx="1772" uly="891" lrx="1987" lry="3242">
+          <seg>順元迄今日は被成御覧候半と</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_012" ulx="1443" uly="897" lrx="1728" lry="3231">
+          <seg>奉存候依之今便には文略御勘定</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_013" ulx="1081" uly="884" lrx="1381" lry="3247">
+          <seg>申上候趣を以可を御取計分は</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_014" ulx="785" uly="873" lrx="1049" lry="3291">
+          <seg>奉存候くれ〳〵も遠方は労出之方は</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_016" ulx="231" uly="798" lrx="456" lry="3338">
+          <seg>一豊名様いて公以重敷へ御右養わらす</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_017" ulx="0" uly="876" lrx="194" lry="3268">
+          <seg>早速御雇可と申候様之親族は</seg>
+        </zone>
+      </zone>
+      <zone type="layer" xml:id="L_short" n="Short lines" change="#ch_L_short" rendition="#r_L_short">
+        <zone type="sign" xml:id="z_f005_001" ulx="6198" uly="1195" lrx="6354" lry="2412">
+          <seg>大名寺社といふ</seg>
+        </zone>
+        <note corresp="#z_f005_001">Low OCR confidence (0.406); check the reading against the image.</note>
+        <zone type="sign" xml:id="z_f005_015" ulx="456" uly="863" lrx="700" lry="1739">
+          <seg>との候</seg>
+        </zone>
+      </zone>
+    </surface>
+  </facsimile>
+</TEI>

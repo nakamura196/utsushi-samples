@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ningen banji saiō ga uma, vol. 3, image 5</title>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Utsushi sample data</authority>
+        <idno type="ge-editor">saiou-uma/f005</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Image: National Diet Library Digital Collections, info:ndljp/pid/10301438, https://dl.ndl.go.jp/pid/10301438. Sign text is NDL Koten OCR output, not corrected by hand. Layer split is mechanical (lines shorter than 60% of the median line height go to "Short lines").</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="ge-editor-tei-profile" version="1">
+          <label>GE Editor TEI profile</label>
+        </application>
+      </appInfo>
+      <tagsDecl>
+        <rendition xml:id="r_L_main" scheme="css">color: #d62728</rendition>
+        <rendition xml:id="r_L_short" scheme="css">color: #1f77b4</rendition>
+      </tagsDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <listChange ordered="true">
+          <change xml:id="ch_L_main" n="Main text"/>
+          <change xml:id="ch_L_short" n="Short lines"/>
+        </listChange>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change type="created" when="2026-12-01T00:00:00Z"/>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile sameAs="https://dl.ndl.go.jp/api/iiif/10301438/manifest.json">
+    <surface ulx="0" uly="0" lrx="5146" lry="3571" sameAs="https://dl.ndl.go.jp/api/iiif/10301438/canvas/5">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/10301438/R0000005/full/full/0/default.jpg"/>
+      <zone type="layer" xml:id="L_main" n="Main text" change="#ch_L_main" rendition="#r_L_main">
+        <zone type="sign" xml:id="z_f005_001" ulx="4276" uly="679" lrx="4381" lry="928">
+          <seg>同同</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_002" ulx="4173" uly="680" lrx="4278" lry="926">
+          <seg>二百斤</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_003" ulx="4098" uly="648" lrx="4152" lry="950">
+          <seg>わざわひは</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_004" ulx="4043" uly="642" lrx="4099" lry="966">
+          <seg>まねきやす</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_005" ulx="3990" uly="640" lrx="4036" lry="978">
+          <seg>しおのれが</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_006" ulx="3933" uly="637" lrx="3991" lry="992">
+          <seg>このむところ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_007" ulx="3884" uly="635" lrx="3933" lry="1000">
+          <seg>みなわさわい</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_008" ulx="3829" uly="634" lrx="3885" lry="991">
+          <seg>なりむかし</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_009" ulx="4180" uly="1023" lrx="4237" lry="1603">
+          <seg>〽とうふにみゝありとつくり</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_010" ulx="4125" uly="1037" lrx="4178" lry="1619">
+          <seg>にくぢありかゝるたのしみも</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_011" ulx="4085" uly="1034" lrx="4133" lry="1505">
+          <seg>いつしかやりてのわさ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_012" ulx="4041" uly="1040" lrx="4088" lry="1394">
+          <seg>わいかたちきゝ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_013" ulx="3750" uly="632" lrx="3819" lry="962">
+          <seg>楚の国の王</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_014" ulx="3683" uly="629" lrx="3745" lry="958">
+          <seg>けんじゆつを</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_015" ulx="3625" uly="629" lrx="3684" lry="960">
+          <seg>このみ給へは</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_016" ulx="3564" uly="624" lrx="3626" lry="970">
+          <seg>おひげのちり</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_017" ulx="3501" uly="624" lrx="3559" lry="955">
+          <seg>をとる臣下</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_018" ulx="3438" uly="621" lrx="3499" lry="970">
+          <seg>人をぶちたを</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_019" ulx="3374" uly="619" lrx="3433" lry="976">
+          <seg>してしゆつせ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_020" ulx="3334" uly="621" lrx="3393" lry="955">
+          <seg>せんとまい日</seg>
+        </zone>
+        <note corresp="#z_f005_020">Low OCR confidence (0.322); check the reading against the image.</note>
+        <zone type="sign" xml:id="z_f005_021" ulx="3324" uly="616" lrx="3379" lry="934">
+          <seg>一せんとまい日</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_022" ulx="3261" uly="613" lrx="3332" lry="1073">
+          <seg>たゝきあつてきづ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_023" ulx="3215" uly="609" lrx="3269" lry="1065">
+          <seg>をこうむるもの</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_024" ulx="3150" uly="606" lrx="3215" lry="1076">
+          <seg>おびたゞしくまた</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_025" ulx="3073" uly="608" lrx="3141" lry="1108">
+          <seg>呉の国の王さまこし</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_026" ulx="3006" uly="606" lrx="3072" lry="1121">
+          <seg>のほそひ女をこの</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_027" ulx="2943" uly="603" lrx="3009" lry="1161">
+          <seg>みたまへばやなぎこし</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_028" ulx="2893" uly="606" lrx="2956" lry="819">
+          <seg>になつて</seg>
+        </zone>
+        <note corresp="#z_f005_028">Low OCR confidence (0.31); check the reading against the image.</note>
+        <zone type="sign" xml:id="z_f005_029" ulx="2882" uly="601" lrx="2946" lry="1174">
+          <seg>になつて近きにいらんと</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_030" ulx="2827" uly="605" lrx="2887" lry="1169">
+          <seg>するおめかけおめしさへ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_031" ulx="2764" uly="597" lrx="2827" lry="1113">
+          <seg>くわずにいてうへて</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_032" ulx="2694" uly="589" lrx="2766" lry="1147">
+          <seg>しぬものおゝしとかや</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_033" ulx="2531" uly="640" lrx="2596" lry="1114">
+          <seg>これみなおのれが</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_034" ulx="2475" uly="646" lrx="2534" lry="1097">
+          <seg>このむわざわひ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_035" ulx="2417" uly="646" lrx="2481" lry="1131">
+          <seg>なりおいらんのまふ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_036" ulx="2356" uly="646" lrx="2417" lry="1121">
+          <seg>ぐるひもいろにひか</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_037" ulx="2292" uly="646" lrx="2354" lry="1118">
+          <seg>るゝしよくごのみ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_038" ulx="2234" uly="648" lrx="2295" lry="1118">
+          <seg>よりつひにくらがへ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_039" ulx="2177" uly="648" lrx="2235" lry="1103">
+          <seg>のわざわひあり</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_040" ulx="2113" uly="648" lrx="2176" lry="1084">
+          <seg>まして人のもの</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_041" ulx="2060" uly="648" lrx="2118" lry="1084">
+          <seg>をものせんことする</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_042" ulx="1994" uly="645" lrx="2062" lry="1092">
+          <seg>どろしうなどは</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_043" ulx="1935" uly="648" lrx="1994" lry="1094">
+          <seg>だいぐわんじやう</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_044" ulx="1873" uly="651" lrx="1936" lry="1002">
+          <seg>じゆかたじけ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_045" ulx="1808" uly="655" lrx="1869" lry="970">
+          <seg>ないとおし</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_046" ulx="1737" uly="653" lrx="1799" lry="973">
+          <seg>いたゞくう</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_047" ulx="1669" uly="651" lrx="1740" lry="947">
+          <seg>しろから</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_048" ulx="1615" uly="648" lrx="1677" lry="947">
+          <seg>とうぞく</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_049" ulx="1552" uly="646" lrx="1616" lry="962">
+          <seg>めうこくな</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_050" ulx="1492" uly="650" lrx="1553" lry="952">
+          <seg>といふわざ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_051" ulx="1428" uly="655" lrx="1494" lry="944">
+          <seg>わひがた</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_052" ulx="1375" uly="658" lrx="1434" lry="884">
+          <seg>ちまち</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_053" ulx="1299" uly="658" lrx="1372" lry="947">
+          <seg>くすなり</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_054" ulx="1180" uly="663" lrx="1258" lry="923">
+          <seg>〽こんやは</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_055" ulx="1110" uly="669" lrx="1182" lry="984">
+          <seg>はやがへり</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_056" ulx="1048" uly="674" lrx="1118" lry="1005">
+          <seg>のきやくじん</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_057" ulx="989" uly="674" lrx="1055" lry="1045">
+          <seg>だからあとへ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_058" ulx="929" uly="675" lrx="991" lry="942">
+          <seg>こつそり</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_059" ulx="862" uly="757" lrx="936" lry="1110">
+          <seg>こい〳〵〳〵</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_060" ulx="4270" uly="2383" lrx="4344" lry="2842">
+          <seg>〽きやくじんがいぬと</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_061" ulx="4225" uly="2385" lrx="4284" lry="2829">
+          <seg>いつてはつていく</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_062" ulx="4162" uly="2385" lrx="4228" lry="2891">
+          <seg>おれがやつより犬の</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_063" ulx="4104" uly="2388" lrx="4167" lry="2872">
+          <seg>やうだわん〳〵〳〵</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_064" ulx="4041" uly="2388" lrx="4106" lry="2752">
+          <seg>きやん〳〵〳〵</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_065" ulx="3974" uly="2477" lrx="4041" lry="2829">
+          <seg>きやんでなけ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_066" ulx="3914" uly="2477" lrx="3974" lry="2846">
+          <seg>りやァかいせい</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_067" ulx="3856" uly="2594" lrx="3913" lry="2819">
+          <seg>にはすか</seg>
+        </zone>
+      </zone>
+      <zone type="layer" xml:id="L_short" n="Short lines" change="#ch_L_short" rendition="#r_L_short">
+        <zone type="sign" xml:id="z_f005_068" ulx="3792" uly="2668" lrx="3848" lry="2763">
+          <seg>れ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_069" ulx="3721" uly="2689" lrx="3782" lry="2795">
+          <seg>ねへ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_070" ulx="2259" uly="2522" lrx="2314" lry="2649">
+          <seg>その</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_071" ulx="2153" uly="2504" lrx="2208" lry="2711">
+          <seg>きつね</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_072" ulx="2091" uly="2505" lrx="2148" lry="2695">
+          <seg>たゞのゝ</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_073" ulx="1988" uly="2544" lrx="2041" lry="2742">
+          <seg>できい</seg>
+        </zone>
+        <zone type="sign" xml:id="z_f005_074" ulx="1928" uly="2621" lrx="1978" lry="2758">
+          <seg>せう</seg>
+        </zone>
+      </zone>
+    </surface>
+  </facsimile>
+</TEI>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title>論語 10卷 一, page 6</title>
+      <respStmt>
+        <resp>Automated transcription</resp>
+        <name ref="https://github.com/ndl-lab/ndlkotenocr-lite">NDL Koten OCR-Lite</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <authority>Utsushi sample data</authority>
+      <availability>
+        <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 (transcription and TEI markup; the images are under the terms of the National Diet Library)</licence>
+      </availability>
+    </publicationStmt>
+    <sourceDesc>
+      <p>論語 10卷 一, Rongo (Analects) in 10 volumes, vol. 1. National Diet Library, call number わ123-20, info:ndljp/pid/11892692, https://dl.ndl.go.jp/pid/11892692. Line text is NDL Koten OCR output, not corrected by hand.</p>
+    </sourceDesc>
+  </fileDesc>
+</teiHeader>
+  <text>
+    <body>
+      <p>
+        <pb n="1"/>
+        <lb corresp="#p1-L001" n="1" type="line"/>子作春秋。明年辛酉子路死於衛。十六年
+        <lb corresp="#p1-L002" n="2" type="line"/>壬戌四月巳丑孔子卒。年七十三。葬魯城一
+        <lb corresp="#p1-L003" n="3" type="line"/>北酒上。弟子皆服心喪三年而去。惟子貢
+        <lb corresp="#p1-L004" n="4" type="line"/>一廬於家上凡六年。孔子生鯉字伯魚先卒。
+        <lb corresp="#p1-L005" n="5" type="line"/>伯魚生仮学子思。作中庸
+        <lb corresp="#p1-L006" n="6" type="line"/>何氏曰魯論語二十篇齊論語別有問王知
+        <lb corresp="#p1-L007" n="7" type="line"/>道凡二十二篇。其二十篇中章句頗多於、
+        <lb corresp="#p1-L008" n="8" type="line"/>魯論。古論出孔子壁中。分堯曰下章子張
+        <lb corresp="#p1-L009" n="9" type="line"/>一問以爲一篇有兩子張凡二十一篇。篇次
+        <lb corresp="#p1-L010" n="10" type="line"/>不與齊魯論同
+        <lb corresp="#p1-L011" n="11" type="line"/>程子曰。論語之書成於有子曽子之門人。故
+        <lb corresp="#p1-L012" n="12" type="line"/>其書独二子以子稱
+        <lb corresp="#p1-L013" n="13" type="line"/>程子曰。讀論語有讀了全然無事者。有讀了
+        <lb corresp="#p1-L014" n="14" type="line"/>一後其中得一兩句喜者有讀了後知好之
+        <lb corresp="#p1-L015" n="15" type="line"/>者。有讀了後直有不知手之舞之足之蹈
+        <lb corresp="#p1-L016" n="16" type="line"/>之者
+      </p>
+    </body>
+  </text>
+  <facsimile sameAs="https://dl.ndl.go.jp/api/iiif/11892692/manifest.json">
+    <surface lrx="8237" lry="5757" sameAs="https://dl.ndl.go.jp/api/iiif/11892692/canvas/6" ulx="0" uly="0" xml:id="page-1" n="1">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/11892692/R0000006/full/full/0/default.jpg" width="8237px" height="5757px"/>
+      <zone xml:id="p1-L001" ulx="6731" uly="1483" lrx="7048" lry="4651"/>
+      <zone xml:id="p1-L002" ulx="6435" uly="1490" lrx="6718" lry="4667"/>
+      <zone xml:id="p1-L003" ulx="6116" uly="1478" lrx="6422" lry="4693"/>
+      <zone xml:id="p1-L004" ulx="5784" uly="1457" lrx="6101" lry="4680"/>
+      <zone xml:id="p1-L005" ulx="5480" uly="1493" lrx="5771" lry="3493"/>
+      <zone xml:id="p1-L006" ulx="5176" uly="1339" lrx="5485" lry="4680"/>
+      <zone xml:id="p1-L007" ulx="4855" uly="1478" lrx="5164" lry="4687"/>
+      <zone xml:id="p1-L008" ulx="4548" uly="1485" lrx="4852" lry="4690"/>
+      <zone xml:id="p1-L009" ulx="3457" uly="1534" lrx="3753" lry="4729"/>
+      <zone xml:id="p1-L010" ulx="3171" uly="1575" lrx="3452" lry="2808"/>
+      <zone xml:id="p1-L011" ulx="2826" uly="1310" lrx="3153" lry="4716"/>
+      <zone xml:id="p1-L012" ulx="2523" uly="1498" lrx="2806" lry="3184"/>
+      <zone xml:id="p1-L013" ulx="2193" uly="1320" lrx="2515" lry="4708"/>
+      <zone xml:id="p1-L014" ulx="1858" uly="1488" lrx="2180" lry="4695"/>
+      <zone xml:id="p1-L015" ulx="1539" uly="1501" lrx="1864" lry="4700"/>
+      <zone xml:id="p1-L016" ulx="1259" uly="1555" lrx="1529" lry="2008"/>
+    </surface>
+  </facsimile>
+</TEI>

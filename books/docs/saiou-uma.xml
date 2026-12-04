@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title>人間万事賽翁馬 3巻</title>
+      <respStmt>
+        <resp>Automated transcription</resp>
+        <name ref="https://github.com/ndl-lab/ndlkotenocr-lite">NDL Koten OCR-Lite</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <authority>Utsushi sample data</authority>
+      <availability>
+        <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 (transcription and TEI markup; the images are under the terms of the National Diet Library)</licence>
+      </availability>
+    </publicationStmt>
+    <sourceDesc>
+      <p>人間万事賽翁馬 3巻, Ningen banji saiō ga uma, vol. 3, by Kyokutei Bakin, illustrated by Kitao Shigemasa, Kansei 12 [1800]. National Diet Library, call number 207-1741, info:ndljp/pid/10301438, https://dl.ndl.go.jp/pid/10301438. Line text is NDL Koten OCR output, not corrected by hand.</p>
+    </sourceDesc>
+  </fileDesc>
+  <revisionDesc status="in-progress">
+    <change type="status" status="in-progress" when="2026-12-02T09:30:00Z" who="https://github.com/utsushi-sample"/>
+  </revisionDesc>
+</teiHeader>
+  <text>
+    <body>
+      <p>
+        <pb n="1"/>
+        <lb corresp="#p1-L001" n="1" type="line"/>よの中の
+        <lb corresp="#p1-L002" n="2" type="line"/>さいわひ
+        <lb corresp="#p1-L003" n="3" type="line"/>といふものは
+        <lb corresp="#p1-L004" n="4" type="line"/>はなはだ
+        <lb corresp="#p1-L005" n="5" type="line"/>ゑがたきもの
+        <lb corresp="#p1-L006" n="6" type="line"/>銅
+        <lb corresp="#p1-L007" n="7" type="line"/>みち
+        <lb corresp="#p1-L008" n="8" type="line"/>をまもる人
+        <lb corresp="#p1-L009" n="9" type="line"/>たま〳〵さいわひに
+        <lb corresp="#p1-L010" n="10" type="line"/>あふ事ありむかし
+        <lb corresp="#p1-L011" n="11" type="line"/>様
+        <lb corresp="#p1-L012" n="12" type="line"/>いつたいまがつた事が
+        <lb corresp="#p1-L013" n="13" type="line"/>きらひにてづりをする
+        <lb corresp="#p1-L014" n="14" type="line"/>にもまつすくなるはりを
+        <lb corresp="#p1-L015" n="15" type="line"/>もちひそのゑさゝへつけされは
+        <lb corresp="#p1-L016" n="16" type="line"/>うをゝつらふといふよくもなく
+        <lb corresp="#p1-L017" n="17" type="line"/>川ふちにくふやくわずのその日ぐらし
+        <lb corresp="#p1-L018" n="18" type="line"/>なれどもみちをまもる事は一日もわす
+        <lb corresp="#p1-L019" n="19" type="line"/>太公望といふけんじんは
+        <lb corresp="#p1-L020" n="20" type="line"/>〽せんせいに
+        <lb corresp="#p1-L021" n="21" type="line"/>あふたるは
+        <lb corresp="#p1-L022" n="22" type="line"/>さいわい〳〵
+        <lb corresp="#p1-L023" n="23" type="line"/>たるまがはら
+        <lb corresp="#p1-L024" n="24" type="line"/>といゝたひ
+        <lb corresp="#p1-L025" n="25" type="line"/>ようだ
+        <lb corresp="#p1-L026" n="26" type="line"/>たゞ天のみちをたのしんて渭水の
+        <lb corresp="#p1-L027" n="27" type="line"/>れすやう〳〵とし七十余におよんで
+        <lb corresp="#p1-L028" n="28" type="line"/>文王といふさいわひにあふてつひには
+        <lb corresp="#p1-L029" n="29" type="line"/>斎の国のあるしとまてなりたりとく
+        <lb corresp="#p1-L030" n="30" type="line"/>ある人さへかくのごとしましてとくも
+        <lb corresp="#p1-L031" n="31" type="line"/>なく才もなきものあながちにさいわい
+        <lb corresp="#p1-L032" n="32" type="line"/>をゑんとすればかへつてわざわひの
+        <lb corresp="#p1-L033" n="33" type="line"/>はしとなる事このつきの
+        <lb corresp="#p1-L034" n="34" type="line"/>のうがきをごらうじろ
+        <lb corresp="#p1-L035" n="35" type="line"/>〽高にくるまをひかせ
+        <lb corresp="#p1-L036" n="36" type="line"/>てむかいにこねへと此
+        <lb corresp="#p1-L037" n="37" type="line"/>ほんのすじにあわねへ
+        <lb corresp="#p1-L038" n="38" type="line"/>けれとゑくみがむづ
+        <lb corresp="#p1-L039" n="39" type="line"/>かしいからてんしよう
+        <lb corresp="#p1-L040" n="40" type="line"/>〽わしがにづらは
+        <lb corresp="#p1-L041" n="41" type="line"/>やきものざらやどんふり
+        <lb corresp="#p1-L042" n="42" type="line"/>などにあるばかりで
+        <lb corresp="#p1-L043" n="43" type="line"/>とんとぶいきなやく
+        <lb corresp="#p1-L044" n="44" type="line"/>しやでござる
+        <lb corresp="#p1-L045" n="45" type="line"/>の馬といふじをもた
+        <lb corresp="#p1-L046" n="46" type="line"/>せてをくこゝらがゑし
+        <lb corresp="#p1-L047" n="47" type="line"/>のかすりふでなり
+        <pb n="2"/>
+        <lb corresp="#p2-L001" n="1" type="line"/>同同
+        <lb corresp="#p2-L002" n="2" type="line"/>二百斤
+        <lb corresp="#p2-L003" n="3" type="line"/>わざわひは
+        <lb corresp="#p2-L004" n="4" type="line"/>まねきやす
+        <lb corresp="#p2-L005" n="5" type="line"/>しおのれが
+        <lb corresp="#p2-L006" n="6" type="line"/>このむところ
+        <lb corresp="#p2-L007" n="7" type="line"/>みなわさわい
+        <lb corresp="#p2-L008" n="8" type="line"/>なりむかし
+        <lb corresp="#p2-L009" n="9" type="line"/>〽とうふにみゝありとつくり
+        <lb corresp="#p2-L010" n="10" type="line"/>にくぢありかゝるたのしみも
+        <lb corresp="#p2-L011" n="11" type="line"/>いつしかやりてのわさ
+        <lb corresp="#p2-L012" n="12" type="line"/>わいかたちきゝ
+        <lb corresp="#p2-L013" n="13" type="line"/>楚の国の王
+        <lb corresp="#p2-L014" n="14" type="line"/>けんじゆつを
+        <lb corresp="#p2-L015" n="15" type="line"/>このみ給へは
+        <lb corresp="#p2-L016" n="16" type="line"/>おひげのちり
+        <lb corresp="#p2-L017" n="17" type="line"/>をとる臣下
+        <lb corresp="#p2-L018" n="18" type="line"/>人をぶちたを
+        <lb corresp="#p2-L019" n="19" type="line"/>してしゆつせ
+        <lb corresp="#p2-L020" n="20" type="line"/>せんとまい日
+        <lb corresp="#p2-L021" n="21" type="line"/>一せんとまい日
+        <lb corresp="#p2-L022" n="22" type="line"/>たゝきあつてきづ
+        <lb corresp="#p2-L023" n="23" type="line"/>をこうむるもの
+        <lb corresp="#p2-L024" n="24" type="line"/>おびたゞしくまた
+        <lb corresp="#p2-L025" n="25" type="line"/>呉の国の王さまこし
+        <lb corresp="#p2-L026" n="26" type="line"/>のほそひ女をこの
+        <lb corresp="#p2-L027" n="27" type="line"/>みたまへばやなぎこし
+        <lb corresp="#p2-L028" n="28" type="line"/>になつて
+        <lb corresp="#p2-L029" n="29" type="line"/>になつて近きにいらんと
+        <lb corresp="#p2-L030" n="30" type="line"/>するおめかけおめしさへ
+        <lb corresp="#p2-L031" n="31" type="line"/>くわずにいてうへて
+        <lb corresp="#p2-L032" n="32" type="line"/>しぬものおゝしとかや
+        <lb corresp="#p2-L033" n="33" type="line"/>これみなおのれが
+        <lb corresp="#p2-L034" n="34" type="line"/>このむわざわひ
+        <lb corresp="#p2-L035" n="35" type="line"/>なりおいらんのまふ
+        <lb corresp="#p2-L036" n="36" type="line"/>ぐるひもいろにひか
+        <lb corresp="#p2-L037" n="37" type="line"/>るゝしよくごのみ
+        <lb corresp="#p2-L038" n="38" type="line"/>よりつひにくらがへ
+        <lb corresp="#p2-L039" n="39" type="line"/>のわざわひあり
+        <lb corresp="#p2-L040" n="40" type="line"/>まして人のもの
+        <lb corresp="#p2-L041" n="41" type="line"/>をものせんことする
+        <lb corresp="#p2-L042" n="42" type="line"/>どろしうなどは
+        <lb corresp="#p2-L043" n="43" type="line"/>だいぐわんじやう
+        <lb corresp="#p2-L044" n="44" type="line"/>じゆかたじけ
+        <lb corresp="#p2-L045" n="45" type="line"/>ないとおし
+        <lb corresp="#p2-L046" n="46" type="line"/>いたゞくう
+        <lb corresp="#p2-L047" n="47" type="line"/>しろから
+        <lb corresp="#p2-L048" n="48" type="line"/>とうぞく
+        <lb corresp="#p2-L049" n="49" type="line"/>めうこくな
+        <lb corresp="#p2-L050" n="50" type="line"/>といふわざ
+        <lb corresp="#p2-L051" n="51" type="line"/>わひがた
+        <lb corresp="#p2-L052" n="52" type="line"/>ちまち
+        <lb corresp="#p2-L053" n="53" type="line"/>くすなり
+        <lb corresp="#p2-L054" n="54" type="line"/>〽こんやは
+        <lb corresp="#p2-L055" n="55" type="line"/>はやがへり
+        <lb corresp="#p2-L056" n="56" type="line"/>のきやくじん
+        <lb corresp="#p2-L057" n="57" type="line"/>だからあとへ
+        <lb corresp="#p2-L058" n="58" type="line"/>こつそり
+        <lb corresp="#p2-L059" n="59" type="line"/>こい〳〵〳〵
+        <lb corresp="#p2-L060" n="60" type="line"/>〽きやくじんがいぬと
+        <lb corresp="#p2-L061" n="61" type="line"/>いつてはつていく
+        <lb corresp="#p2-L062" n="62" type="line"/>おれがやつより犬の
+        <lb corresp="#p2-L063" n="63" type="line"/>やうだわん〳〵〳〵
+        <lb corresp="#p2-L064" n="64" type="line"/>きやん〳〵〳〵
+        <lb corresp="#p2-L065" n="65" type="line"/>きやんでなけ
+        <lb corresp="#p2-L066" n="66" type="line"/>りやァかいせい
+        <lb corresp="#p2-L067" n="67" type="line"/>にはすか
+        <lb corresp="#p2-L068" n="68" type="line"/>れ
+        <lb corresp="#p2-L069" n="69" type="line"/>ねへ
+        <lb corresp="#p2-L070" n="70" type="line"/>その
+        <lb corresp="#p2-L071" n="71" type="line"/>きつね
+        <lb corresp="#p2-L072" n="72" type="line"/>たゞのゝ
+        <lb corresp="#p2-L073" n="73" type="line"/>できい
+        <lb corresp="#p2-L074" n="74" type="line"/>せう
+        <pb n="3"/>
+        <lb corresp="#p3-L001" n="1" type="line"/>不題むかし〳〵
+        <lb corresp="#p3-L002" n="2" type="line"/>かしむまを引
+        <lb corresp="#p3-L003" n="3" type="line"/>てよをわたる馬
+        <lb corresp="#p3-L004" n="4" type="line"/>九郎といふもの
+        <lb corresp="#p3-L005" n="5" type="line"/>ひとりの男子を
+        <lb corresp="#p3-L006" n="6" type="line"/>もちて馬太郎
+        <lb corresp="#p3-L007" n="7" type="line"/>とよびけるが子
+        <lb corresp="#p3-L008" n="8" type="line"/>にまよふはおやの
+        <lb corresp="#p3-L009" n="9" type="line"/>ならひにて馬九郎
+        <lb corresp="#p3-L010" n="10" type="line"/>もせかれ馬太郎に
+        <lb corresp="#p3-L011" n="11" type="line"/>此うへもなき出せをさ
+        <lb corresp="#p3-L012" n="12" type="line"/>せてひだりうぢわで
+        <lb corresp="#p3-L013" n="13" type="line"/>て
+        <lb corresp="#p3-L014" n="14" type="line"/>ゆくすへをたのし
+        <lb corresp="#p3-L015" n="15" type="line"/>かけよくしんの
+        <lb corresp="#p3-L016" n="16" type="line"/>ありたけを。
+        <lb corresp="#p3-L017" n="17" type="line"/>ねがひける折
+        <lb corresp="#p3-L018" n="18" type="line"/>からまい日せう
+        <lb corresp="#p3-L019" n="19" type="line"/>ばいのゆきも
+        <lb corresp="#p3-L020" n="20" type="line"/>どりするの□□
+        <lb corresp="#p3-L021" n="21" type="line"/>にいしの馬頭
+        <lb corresp="#p3-L022" n="22" type="line"/>くわんぜおんたゝ
+        <lb corresp="#p3-L023" n="23" type="line"/>せ給ひけれは馬
+        <lb corresp="#p3-L024" n="24" type="line"/>ぐわんせをんはねまし
+        <lb corresp="#p3-L025" n="25" type="line"/>まんとつね〴〵かみ
+        <lb corresp="#p3-L026" n="26" type="line"/>ほとけへきぐわんを
+        <lb corresp="#p3-L027" n="27" type="line"/>九郎女と思ひけるは
+        <lb corresp="#p3-L028" n="28" type="line"/>かいむりやうのちかひあつて
+        <lb corresp="#p3-L029" n="29" type="line"/>ゆきもどりにはかな
+        <lb corresp="#p3-L030" n="30" type="line"/>らずくわんをんさま
+        <lb corresp="#p3-L031" n="31" type="line"/>をおたのみ申て
+        <lb corresp="#p3-L032" n="32" type="line"/>さいわいをさづけ給ふぼさつなれば
+        <lb corresp="#p3-L033" n="33" type="line"/>馬太郎が身のうへを此くわんぜをん
+        <lb corresp="#p3-L034" n="34" type="line"/>におたのみ申さんとあさ夕の
+        <lb corresp="#p3-L035" n="35" type="line"/>むりそくのかねを
+        <lb corresp="#p3-L036" n="36" type="line"/>かりたがるごとく
+        <lb corresp="#p3-L037" n="37" type="line"/>できぬ事まで
+        <lb corresp="#p3-L038" n="38" type="line"/>ならへたてゝよく
+        <lb corresp="#p3-L039" n="39" type="line"/>しんまん〳〵とく
+        <lb corresp="#p3-L040" n="40" type="line"/>どきける
+        <lb corresp="#p3-L041" n="41" type="line"/>くわんをんさまのたまはく
+        <lb corresp="#p3-L042" n="42" type="line"/>〽おれが此やうにこわ
+        <lb corresp="#p3-L043" n="43" type="line"/>いかほくしているも
+        <lb corresp="#p3-L044" n="44" type="line"/>しゆじやうの心の内
+        <lb corresp="#p3-L045" n="45" type="line"/>がしやうしでなら
+        <lb corresp="#p3-L046" n="46" type="line"/>ねへからのことだ
+        <lb corresp="#p3-L047" n="47" type="line"/>ても六本もつて
+        <lb corresp="#p3-L048" n="48" type="line"/>ても六本もつて
+        <lb corresp="#p3-L049" n="49" type="line"/>いれどさま〴〵
+        <lb corresp="#p3-L050" n="50" type="line"/>の事をたのまれ
+        <lb corresp="#p3-L051" n="51" type="line"/>るゆへこれでも
+        <lb corresp="#p3-L052" n="52" type="line"/>たらねへ
+        <lb corresp="#p3-L053" n="53" type="line"/>またのたまはく
+        <lb corresp="#p3-L054" n="54" type="line"/>〽おれが左の下の
+        <lb corresp="#p3-L055" n="55" type="line"/>手にもつている
+        <lb corresp="#p3-L056" n="56" type="line"/>さいわいといふ
+        <lb corresp="#p3-L057" n="57" type="line"/>もじがあるがあ
+        <lb corresp="#p3-L058" n="58" type="line"/>まりちいさいゆん
+        <lb corresp="#p3-L059" n="59" type="line"/>人のきがつけば
+        <lb corresp="#p3-L060" n="60" type="line"/>〽おやの心
+        <lb corresp="#p3-L061" n="61" type="line"/>ねしら
+        <lb corresp="#p3-L062" n="62" type="line"/>小ぞうめ
+        <lb corresp="#p3-L063" n="63" type="line"/>下にそうめ
+        <lb corresp="#p3-L064" n="64" type="line"/>だんごを
+        <lb corresp="#p3-L065" n="65" type="line"/>よこぐわへに
+        <lb corresp="#p3-L066" n="66" type="line"/>していつ
+        <lb corresp="#p3-L067" n="67" type="line"/>こうによく
+        <lb corresp="#p3-L068" n="68" type="line"/>けらがが
+        <lb corresp="#p3-L069" n="69" type="line"/>けが
+        <lb corresp="#p3-L070" n="70" type="line"/>なら
+        <lb corresp="#p3-L071" n="71" type="line"/>〽なむくわんぜをん
+        <lb corresp="#p3-L072" n="72" type="line"/>さませがれ
+        <lb corresp="#p3-L073" n="73" type="line"/>十太太
+        <lb corresp="#p3-L074" n="74" type="line"/>を
+        <lb corresp="#p3-L075" n="75" type="line"/>大名
+        <lb corresp="#p3-L076" n="76" type="line"/>国でも
+        <lb corresp="#p3-L077" n="77" type="line"/>くげに
+        <lb corresp="#p3-L078" n="78" type="line"/>でも又は
+        <lb corresp="#p3-L079" n="79" type="line"/>とち万両
+        <lb corresp="#p3-L080" n="80" type="line"/>にてもな
+        <lb corresp="#p3-L081" n="81" type="line"/>されてくだ
+        <lb corresp="#p3-L082" n="82" type="line"/>にもませ
+        <lb corresp="#p3-L083" n="83" type="line"/>は下〳〵大ぜいでは
+        <lb corresp="#p3-L084" n="84" type="line"/>ハイ〳〵大せいではこざり
+        <lb corresp="#p3-L085" n="85" type="line"/>ませぬたつたひとりの
+        <lb corresp="#p3-L086" n="86" type="line"/>子でござり
+        <lb corresp="#p3-L087" n="87" type="line"/>いつては
+      </p>
+    </body>
+  </text>
+  <facsimile sameAs="https://dl.ndl.go.jp/api/iiif/10301438/manifest.json">
+    <surface lrx="5146" lry="3571" sameAs="https://dl.ndl.go.jp/api/iiif/10301438/canvas/4" ulx="0" uly="0" xml:id="page-1" n="1">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/10301438/R0000004/full/full/0/default.jpg" width="5146px" height="3571px"/>
+      <zone xml:id="p1-L001" ulx="4106" uly="618" lrx="4160" lry="893"/>
+      <zone xml:id="p1-L002" ulx="4057" uly="616" lrx="4106" lry="889"/>
+      <zone xml:id="p1-L003" ulx="3999" uly="613" lrx="4057" lry="931"/>
+      <zone xml:id="p1-L004" ulx="3946" uly="611" lrx="3998" lry="901"/>
+      <zone xml:id="p1-L005" ulx="3882" uly="606" lrx="3945" lry="958"/>
+      <zone xml:id="p1-L006" ulx="3871" uly="1058" lrx="3953" lry="1164"/>
+      <zone xml:id="p1-L007" ulx="3430" uly="601" lrx="3467" lry="704"/>
+      <zone xml:id="p1-L008" ulx="3364" uly="590" lrx="3429" lry="957"/>
+      <zone xml:id="p1-L009" ulx="3298" uly="584" lrx="3372" lry="1143"/>
+      <zone xml:id="p1-L010" ulx="3242" uly="589" lrx="3311" lry="1126"/>
+      <zone xml:id="p1-L011" ulx="3216" uly="1159" lrx="3321" lry="1319"/>
+      <zone xml:id="p1-L012" ulx="3102" uly="582" lrx="3171" lry="1237"/>
+      <zone xml:id="p1-L013" ulx="3039" uly="582" lrx="3109" lry="1229"/>
+      <zone xml:id="p1-L014" ulx="2972" uly="572" lrx="3043" lry="1354"/>
+      <zone xml:id="p1-L015" ulx="2899" uly="571" lrx="2975" lry="1386"/>
+      <zone xml:id="p1-L016" ulx="2842" uly="568" lrx="2912" lry="1418"/>
+      <zone xml:id="p1-L017" ulx="2729" uly="553" lrx="2798" lry="1619"/>
+      <zone xml:id="p1-L018" ulx="2674" uly="569" lrx="2740" lry="1637"/>
+      <zone xml:id="p1-L019" ulx="3155" uly="585" lrx="3240" lry="1354"/>
+      <zone xml:id="p1-L020" ulx="3281" uly="1430" lrx="3343" lry="1722"/>
+      <zone xml:id="p1-L021" ulx="3223" uly="1441" lrx="3281" lry="1721"/>
+      <zone xml:id="p1-L022" ulx="3158" uly="1438" lrx="3218" lry="1754"/>
+      <zone xml:id="p1-L023" ulx="3104" uly="1444" lrx="3155" lry="1816"/>
+      <zone xml:id="p1-L024" ulx="3052" uly="1444" lrx="3105" lry="1753"/>
+      <zone xml:id="p1-L025" ulx="2999" uly="1581" lrx="3047" lry="1803"/>
+      <zone xml:id="p1-L026" ulx="2784" uly="560" lrx="2856" lry="1570"/>
+      <zone xml:id="p1-L027" ulx="2546" uly="560" lrx="2608" lry="1576"/>
+      <zone xml:id="p1-L028" ulx="2477" uly="560" lrx="2550" lry="1573"/>
+      <zone xml:id="p1-L029" ulx="2393" uly="569" lrx="2481" lry="1566"/>
+      <zone xml:id="p1-L030" ulx="2319" uly="569" lrx="2406" lry="1565"/>
+      <zone xml:id="p1-L031" ulx="2245" uly="569" lrx="2325" lry="1557"/>
+      <zone xml:id="p1-L032" ulx="2171" uly="571" lrx="2247" lry="1555"/>
+      <zone xml:id="p1-L033" ulx="2105" uly="568" lrx="2169" lry="1322"/>
+      <zone xml:id="p1-L034" ulx="2044" uly="569" lrx="2108" lry="1317"/>
+      <zone xml:id="p1-L035" ulx="1631" uly="590" lrx="1705" lry="1143"/>
+      <zone xml:id="p1-L036" ulx="1570" uly="600" lrx="1632" lry="1151"/>
+      <zone xml:id="p1-L037" ulx="1504" uly="603" lrx="1578" lry="1192"/>
+      <zone xml:id="p1-L038" ulx="1436" uly="605" lrx="1508" lry="1195"/>
+      <zone xml:id="p1-L039" ulx="1370" uly="603" lrx="1434" lry="1209"/>
+      <zone xml:id="p1-L040" ulx="1872" uly="1227" lrx="1947" lry="1639"/>
+      <zone xml:id="p1-L041" ulx="1816" uly="1248" lrx="1886" lry="1867"/>
+      <zone xml:id="p1-L042" ulx="1751" uly="1251" lrx="1817" lry="1787"/>
+      <zone xml:id="p1-L043" ulx="1695" uly="1261" lrx="1759" lry="1798"/>
+      <zone xml:id="p1-L044" ulx="1640" uly="1261" lrx="1709" lry="1589"/>
+      <zone xml:id="p1-L045" ulx="1304" uly="600" lrx="1369" lry="1225"/>
+      <zone xml:id="p1-L046" ulx="1241" uly="603" lrx="1309" lry="1232"/>
+      <zone xml:id="p1-L047" ulx="1169" uly="606" lrx="1248" lry="1204"/>
+    </surface>
+    <surface lrx="5146" lry="3571" sameAs="https://dl.ndl.go.jp/api/iiif/10301438/canvas/5" ulx="0" uly="0" xml:id="page-2" n="2">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/10301438/R0000005/full/full/0/default.jpg" width="5146px" height="3571px"/>
+      <zone xml:id="p2-L001" ulx="4276" uly="679" lrx="4381" lry="928"/>
+      <zone xml:id="p2-L002" ulx="4173" uly="680" lrx="4278" lry="926"/>
+      <zone xml:id="p2-L003" ulx="4098" uly="648" lrx="4152" lry="950"/>
+      <zone xml:id="p2-L004" ulx="4043" uly="642" lrx="4099" lry="966"/>
+      <zone xml:id="p2-L005" ulx="3990" uly="640" lrx="4036" lry="978"/>
+      <zone xml:id="p2-L006" ulx="3933" uly="637" lrx="3991" lry="992"/>
+      <zone xml:id="p2-L007" ulx="3884" uly="635" lrx="3933" lry="1000"/>
+      <zone xml:id="p2-L008" ulx="3829" uly="634" lrx="3885" lry="991"/>
+      <zone xml:id="p2-L009" ulx="4180" uly="1023" lrx="4237" lry="1603"/>
+      <zone xml:id="p2-L010" ulx="4125" uly="1037" lrx="4178" lry="1619"/>
+      <zone xml:id="p2-L011" ulx="4085" uly="1034" lrx="4133" lry="1505"/>
+      <zone xml:id="p2-L012" ulx="4041" uly="1040" lrx="4088" lry="1394"/>
+      <zone xml:id="p2-L013" ulx="3750" uly="632" lrx="3819" lry="962"/>
+      <zone xml:id="p2-L014" ulx="3683" uly="629" lrx="3745" lry="958"/>
+      <zone xml:id="p2-L015" ulx="3625" uly="629" lrx="3684" lry="960"/>
+      <zone xml:id="p2-L016" ulx="3564" uly="624" lrx="3626" lry="970"/>
+      <zone xml:id="p2-L017" ulx="3501" uly="624" lrx="3559" lry="955"/>
+      <zone xml:id="p2-L018" ulx="3438" uly="621" lrx="3499" lry="970"/>
+      <zone xml:id="p2-L019" ulx="3374" uly="619" lrx="3433" lry="976"/>
+      <zone xml:id="p2-L020" ulx="3334" uly="621" lrx="3393" lry="955"/>
+      <zone xml:id="p2-L021" ulx="3324" uly="616" lrx="3379" lry="934"/>
+      <zone xml:id="p2-L022" ulx="3261" uly="613" lrx="3332" lry="1073"/>
+      <zone xml:id="p2-L023" ulx="3215" uly="609" lrx="3269" lry="1065"/>
+      <zone xml:id="p2-L024" ulx="3150" uly="606" lrx="3215" lry="1076"/>
+      <zone xml:id="p2-L025" ulx="3073" uly="608" lrx="3141" lry="1108"/>
+      <zone xml:id="p2-L026" ulx="3006" uly="606" lrx="3072" lry="1121"/>
+      <zone xml:id="p2-L027" ulx="2943" uly="603" lrx="3009" lry="1161"/>
+      <zone xml:id="p2-L028" ulx="2893" uly="606" lrx="2956" lry="819"/>
+      <zone xml:id="p2-L029" ulx="2882" uly="601" lrx="2946" lry="1174"/>
+      <zone xml:id="p2-L030" ulx="2827" uly="605" lrx="2887" lry="1169"/>
+      <zone xml:id="p2-L031" ulx="2764" uly="597" lrx="2827" lry="1113"/>
+      <zone xml:id="p2-L032" ulx="2694" uly="589" lrx="2766" lry="1147"/>
+      <zone xml:id="p2-L033" ulx="2531" uly="640" lrx="2596" lry="1114"/>
+      <zone xml:id="p2-L034" ulx="2475" uly="646" lrx="2534" lry="1097"/>
+      <zone xml:id="p2-L035" ulx="2417" uly="646" lrx="2481" lry="1131"/>
+      <zone xml:id="p2-L036" ulx="2356" uly="646" lrx="2417" lry="1121"/>
+      <zone xml:id="p2-L037" ulx="2292" uly="646" lrx="2354" lry="1118"/>
+      <zone xml:id="p2-L038" ulx="2234" uly="648" lrx="2295" lry="1118"/>
+      <zone xml:id="p2-L039" ulx="2177" uly="648" lrx="2235" lry="1103"/>
+      <zone xml:id="p2-L040" ulx="2113" uly="648" lrx="2176" lry="1084"/>
+      <zone xml:id="p2-L041" ulx="2060" uly="648" lrx="2118" lry="1084"/>
+      <zone xml:id="p2-L042" ulx="1994" uly="645" lrx="2062" lry="1092"/>
+      <zone xml:id="p2-L043" ulx="1935" uly="648" lrx="1994" lry="1094"/>
+      <zone xml:id="p2-L044" ulx="1873" uly="651" lrx="1936" lry="1002"/>
+      <zone xml:id="p2-L045" ulx="1808" uly="655" lrx="1869" lry="970"/>
+      <zone xml:id="p2-L046" ulx="1737" uly="653" lrx="1799" lry="973"/>
+      <zone xml:id="p2-L047" ulx="1669" uly="651" lrx="1740" lry="947"/>
+      <zone xml:id="p2-L048" ulx="1615" uly="648" lrx="1677" lry="947"/>
+      <zone xml:id="p2-L049" ulx="1552" uly="646" lrx="1616" lry="962"/>
+      <zone xml:id="p2-L050" ulx="1492" uly="650" lrx="1553" lry="952"/>
+      <zone xml:id="p2-L051" ulx="1428" uly="655" lrx="1494" lry="944"/>
+      <zone xml:id="p2-L052" ulx="1375" uly="658" lrx="1434" lry="884"/>
+      <zone xml:id="p2-L053" ulx="1299" uly="658" lrx="1372" lry="947"/>
+      <zone xml:id="p2-L054" ulx="1180" uly="663" lrx="1258" lry="923"/>
+      <zone xml:id="p2-L055" ulx="1110" uly="669" lrx="1182" lry="984"/>
+      <zone xml:id="p2-L056" ulx="1048" uly="674" lrx="1118" lry="1005"/>
+      <zone xml:id="p2-L057" ulx="989" uly="674" lrx="1055" lry="1045"/>
+      <zone xml:id="p2-L058" ulx="929" uly="675" lrx="991" lry="942"/>
+      <zone xml:id="p2-L059" ulx="862" uly="757" lrx="936" lry="1110"/>
+      <zone xml:id="p2-L060" ulx="4270" uly="2383" lrx="4344" lry="2842"/>
+      <zone xml:id="p2-L061" ulx="4225" uly="2385" lrx="4284" lry="2829"/>
+      <zone xml:id="p2-L062" ulx="4162" uly="2385" lrx="4228" lry="2891"/>
+      <zone xml:id="p2-L063" ulx="4104" uly="2388" lrx="4167" lry="2872"/>
+      <zone xml:id="p2-L064" ulx="4041" uly="2388" lrx="4106" lry="2752"/>
+      <zone xml:id="p2-L065" ulx="3974" uly="2477" lrx="4041" lry="2829"/>
+      <zone xml:id="p2-L066" ulx="3914" uly="2477" lrx="3974" lry="2846"/>
+      <zone xml:id="p2-L067" ulx="3856" uly="2594" lrx="3913" lry="2819"/>
+      <zone xml:id="p2-L068" ulx="3792" uly="2668" lrx="3848" lry="2763"/>
+      <zone xml:id="p2-L069" ulx="3721" uly="2689" lrx="3782" lry="2795"/>
+      <zone xml:id="p2-L070" ulx="2259" uly="2522" lrx="2314" lry="2649"/>
+      <zone xml:id="p2-L071" ulx="2153" uly="2504" lrx="2208" lry="2711"/>
+      <zone xml:id="p2-L072" ulx="2091" uly="2505" lrx="2148" lry="2695"/>
+      <zone xml:id="p2-L073" ulx="1988" uly="2544" lrx="2041" lry="2742"/>
+      <zone xml:id="p2-L074" ulx="1928" uly="2621" lrx="1978" lry="2758"/>
+    </surface>
+    <surface lrx="5146" lry="3571" sameAs="https://dl.ndl.go.jp/api/iiif/10301438/canvas/6" ulx="0" uly="0" xml:id="page-3" n="3">
+      <graphic url="https://dl.ndl.go.jp/api/iiif/10301438/R0000006/full/full/0/default.jpg" width="5146px" height="3571px"/>
+      <zone xml:id="p3-L001" ulx="4316" uly="666" lrx="4398" lry="1118"/>
+      <zone xml:id="p3-L002" ulx="4253" uly="666" lrx="4321" lry="1116"/>
+      <zone xml:id="p3-L003" ulx="4189" uly="663" lrx="4263" lry="1127"/>
+      <zone xml:id="p3-L004" ulx="4115" uly="663" lrx="4191" lry="1119"/>
+      <zone xml:id="p3-L005" ulx="4049" uly="659" lrx="4123" lry="1113"/>
+      <zone xml:id="p3-L006" ulx="3988" uly="659" lrx="4056" lry="1103"/>
+      <zone xml:id="p3-L007" ulx="3935" uly="663" lrx="3995" lry="1103"/>
+      <zone xml:id="p3-L008" ulx="3864" uly="658" lrx="3935" lry="1122"/>
+      <zone xml:id="p3-L009" ulx="3805" uly="653" lrx="3869" lry="1147"/>
+      <zone xml:id="p3-L010" ulx="3742" uly="651" lrx="3806" lry="1158"/>
+      <zone xml:id="p3-L011" ulx="3675" uly="651" lrx="3740" lry="1158"/>
+      <zone xml:id="p3-L012" ulx="3607" uly="651" lrx="3670" lry="1159"/>
+      <zone xml:id="p3-L013" ulx="3570" uly="643" lrx="3638" lry="1148"/>
+      <zone xml:id="p3-L014" ulx="3541" uly="646" lrx="3602" lry="1131"/>
+      <zone xml:id="p3-L015" ulx="3343" uly="648" lrx="3406" lry="1061"/>
+      <zone xml:id="p3-L016" ulx="3289" uly="648" lrx="3364" lry="1040"/>
+      <zone xml:id="p3-L017" ulx="3221" uly="643" lrx="3292" lry="1032"/>
+      <zone xml:id="p3-L018" ulx="3162" uly="643" lrx="3219" lry="1044"/>
+      <zone xml:id="p3-L019" ulx="3097" uly="638" lrx="3162" lry="1044"/>
+      <zone xml:id="p3-L020" ulx="3035" uly="640" lrx="3096" lry="1052"/>
+      <zone xml:id="p3-L021" ulx="2967" uly="638" lrx="3036" lry="1057"/>
+      <zone xml:id="p3-L022" ulx="2903" uly="638" lrx="2972" lry="1057"/>
+      <zone xml:id="p3-L023" ulx="2838" uly="635" lrx="2904" lry="1074"/>
+      <zone xml:id="p3-L024" ulx="2716" uly="626" lrx="2782" lry="1193"/>
+      <zone xml:id="p3-L025" ulx="3478" uly="646" lrx="3538" lry="1134"/>
+      <zone xml:id="p3-L026" ulx="3406" uly="645" lrx="3480" lry="1139"/>
+      <zone xml:id="p3-L027" ulx="2774" uly="629" lrx="2840" lry="1177"/>
+      <zone xml:id="p3-L028" ulx="2649" uly="627" lrx="2726" lry="1402"/>
+      <zone xml:id="p3-L029" ulx="2369" uly="595" lrx="2425" lry="1057"/>
+      <zone xml:id="p3-L030" ulx="2303" uly="600" lrx="2369" lry="1034"/>
+      <zone xml:id="p3-L031" ulx="2245" uly="598" lrx="2303" lry="1018"/>
+      <zone xml:id="p3-L032" ulx="2530" uly="595" lrx="2600" lry="1444"/>
+      <zone xml:id="p3-L033" ulx="2473" uly="597" lrx="2536" lry="1439"/>
+      <zone xml:id="p3-L034" ulx="2420" uly="597" lrx="2480" lry="1335"/>
+      <zone xml:id="p3-L035" ulx="2177" uly="597" lrx="2242" lry="1029"/>
+      <zone xml:id="p3-L036" ulx="2121" uly="595" lrx="2177" lry="1016"/>
+      <zone xml:id="p3-L037" ulx="2065" uly="593" lrx="2126" lry="1013"/>
+      <zone xml:id="p3-L038" ulx="2004" uly="597" lrx="2065" lry="1012"/>
+      <zone xml:id="p3-L039" ulx="1939" uly="598" lrx="2005" lry="1026"/>
+      <zone xml:id="p3-L040" ulx="1882" uly="605" lrx="1938" lry="878"/>
+      <zone xml:id="p3-L041" ulx="1840" uly="603" lrx="1890" lry="1036"/>
+      <zone xml:id="p3-L042" ulx="1774" uly="600" lrx="1840" lry="1055"/>
+      <zone xml:id="p3-L043" ulx="1711" uly="600" lrx="1771" lry="1037"/>
+      <zone xml:id="p3-L044" ulx="1645" uly="598" lrx="1713" lry="1052"/>
+      <zone xml:id="p3-L045" ulx="1586" uly="600" lrx="1652" lry="1040"/>
+      <zone xml:id="p3-L046" ulx="1523" uly="600" lrx="1589" lry="1044"/>
+      <zone xml:id="p3-L047" ulx="1481" uly="600" lrx="1552" lry="1034"/>
+      <zone xml:id="p3-L048" ulx="1467" uly="601" lrx="1529" lry="1024"/>
+      <zone xml:id="p3-L049" ulx="1409" uly="603" lrx="1467" lry="1034"/>
+      <zone xml:id="p3-L050" ulx="1344" uly="601" lrx="1409" lry="1034"/>
+      <zone xml:id="p3-L051" ulx="1280" uly="603" lrx="1344" lry="1016"/>
+      <zone xml:id="p3-L052" ulx="1221" uly="605" lrx="1280" lry="897"/>
+      <zone xml:id="p3-L053" ulx="1179" uly="605" lrx="1229" lry="893"/>
+      <zone xml:id="p3-L054" ulx="1135" uly="601" lrx="1204" lry="1039"/>
+      <zone xml:id="p3-L055" ulx="1079" uly="603" lrx="1137" lry="994"/>
+      <zone xml:id="p3-L056" ulx="1026" uly="605" lrx="1085" lry="984"/>
+      <zone xml:id="p3-L057" ulx="976" uly="603" lrx="1036" lry="1005"/>
+      <zone xml:id="p3-L058" ulx="936" uly="600" lrx="989" lry="987"/>
+      <zone xml:id="p3-L059" ulx="878" uly="601" lrx="946" lry="960"/>
+      <zone xml:id="p3-L060" ulx="2809" uly="1759" lrx="2875" lry="1976"/>
+      <zone xml:id="p3-L061" ulx="2758" uly="1838" lrx="2806" lry="1999"/>
+      <zone xml:id="p3-L062" ulx="2690" uly="1843" lrx="2740" lry="2049"/>
+      <zone xml:id="p3-L063" ulx="2682" uly="1812" lrx="2734" lry="2031"/>
+      <zone xml:id="p3-L064" ulx="2639" uly="1812" lrx="2681" lry="2029"/>
+      <zone xml:id="p3-L065" ulx="2557" uly="1722" lrx="2599" lry="2033"/>
+      <zone xml:id="p3-L066" ulx="2510" uly="1727" lrx="2557" lry="1967"/>
+      <zone xml:id="p3-L067" ulx="2464" uly="1727" lrx="2509" lry="1947"/>
+      <zone xml:id="p3-L068" ulx="2446" uly="1729" lrx="2507" lry="1922"/>
+      <zone xml:id="p3-L069" ulx="2431" uly="1726" lrx="2497" lry="1857"/>
+      <zone xml:id="p3-L070" ulx="2390" uly="1795" lrx="2436" lry="1902"/>
+      <zone xml:id="p3-L071" ulx="3457" uly="2528" lrx="3535" lry="2919"/>
+      <zone xml:id="p3-L072" ulx="3388" uly="2674" lrx="3445" lry="2925"/>
+      <zone xml:id="p3-L073" ulx="3322" uly="2642" lrx="3374" lry="2922"/>
+      <zone xml:id="p3-L074" ulx="3268" uly="2838" lrx="3314" lry="2924"/>
+      <zone xml:id="p3-L075" ulx="3211" uly="2798" lrx="3263" lry="2911"/>
+      <zone xml:id="p3-L076" ulx="3158" uly="2755" lrx="3205" lry="2911"/>
+      <zone xml:id="p3-L077" ulx="3096" uly="2702" lrx="3154" lry="2893"/>
+      <zone xml:id="p3-L078" ulx="3041" uly="2697" lrx="3096" lry="2911"/>
+      <zone xml:id="p3-L079" ulx="2985" uly="2684" lrx="3041" lry="2919"/>
+      <zone xml:id="p3-L080" ulx="2874" uly="2698" lrx="2925" lry="2919"/>
+      <zone xml:id="p3-L081" ulx="2811" uly="2652" lrx="2866" lry="2912"/>
+      <zone xml:id="p3-L082" ulx="2764" uly="2652" lrx="2806" lry="2880"/>
+      <zone xml:id="p3-L083" ulx="2721" uly="2382" lrx="2771" lry="2735"/>
+      <zone xml:id="p3-L084" ulx="2710" uly="2385" lrx="2763" lry="2901"/>
+      <zone xml:id="p3-L085" ulx="2649" uly="2388" lrx="2716" lry="2904"/>
+      <zone xml:id="p3-L086" ulx="2637" uly="2378" lrx="2695" lry="2898"/>
+      <zone xml:id="p3-L087" ulx="2555" uly="2483" lrx="2600" lry="2885"/>
+    </surface>
+  </facsimile>
+</TEI>
